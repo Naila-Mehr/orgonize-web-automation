@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  tests:
+    build: .
+    environment:
+      - BASE_URL=http://app:3000
+      - HEADLESS=true
+      - BROWSER=chromium
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./videos:/app/videos
+      - ./screenshots:/app/screenshots
+      - ./logs:/app/logs
+    depends_on:
+      - app
+  
+  app:
+    image: orgonize:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=test
+    # Add your app configuration here

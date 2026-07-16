@@ -1,0 +1,120 @@
+name: Orgonize Automation Tests
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+  schedule:
+    - cron: '0 2 * * *'  # Daily at 2 AM
+
+jobs:
+  smoke-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12', '3.13']
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+    
+    - name: Cache pip packages
+      uses: actions/cache@v3
+      with:
+        path: ~/.cache/pip
+        key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
+        restore-keys: |
+          ${{ runner.os }}-pip-
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Install Playwright browsers
+      run: playwright install --with-deps chromium
+    
+    - name: Run smoke tests
+      run: pytest -m smoke -v --alluredir=allure-results
+      env:
+        HEADLESS: true
+        BASE_URL: ${{ secrets.TEST_BASE_URL || 'http://localhost:3000' }}
+    
+    - name: Upload Allure results
+      if: always()
+      uses: actions/upload-artifact@v3
+      with:
+        name: allure-results-smoke
+        path: allure-results/
+
+  regression-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.13'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Install Playwright browsers
+      run: playwright install --with-deps chromium
+    
+    - name: Run regression tests
+      run: pytest -m regression -v --alluredir=allure-results
+      env:
+        HEADLESS: true
+        BASE_URL: ${{ secrets.TEST_BASE_URL || 'http://localhost:3000' }}
+    
+    - name: Upload Allure results
+      if: always()
+      uses: actions/upload-artifact@v3
+      with:
+        name: allure-results-regression
+        path: allure-results/
+    
+    - name: Upload videos
+      if: failure()
+      uses: actions/upload-artifact@v3
+      with:
+        name: videos
+        path: videos/
+    
+    - name: Upload screenshots
+      if: failure()
+      uses: actions/upload-artifact@v3
+      with:
+        name: screenshots
+        path: screenshots/
+
+  report:
+    needs: [smoke-tests, regression-tests]
+    runs-on: ubuntu-latest
+    if: always()
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Download all artifacts
+      uses: actions/download-artifact@v3
+    
+    - name: Publish Allure Report
+      uses: simple-elf/allure-report-action@master
+      with:
+        allure_results: allure-results-smoke,allure-results-regression
+        allure_history: allure-history
+        keep_reports: 20

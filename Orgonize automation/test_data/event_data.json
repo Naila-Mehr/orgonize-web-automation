@@ -1,0 +1,21 @@
+[
+  {
+    "scenario": "orgonize paid Event creation",
+    "type_and_interaction": {
+      "event_type": "public",
+      "system_type": "orgonize",
+      "communication_type" : "notice-board"
+    },
+    "details": {
+      "name": "AI Innovation Summit 2026",
+      "about": "A deep dive into advanced automation and neural networks.",
+      "contact": "events@techcorp.com"
+    },
+    "location_and_currency": {
+      "venue": "Silicon Center, Hall 5",
+      "currency": "USD",
+      "ticket_price": "299"
+    }
+  }
+
+]
