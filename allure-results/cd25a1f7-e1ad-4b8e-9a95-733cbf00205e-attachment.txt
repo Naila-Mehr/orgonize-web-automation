@@ -1,0 +1,12 @@
+[32mINFO    [0m pages.base_page:events_page.py:98 Navigating to Events page
+[32mINFO    [0m pages.base_page:events_page.py:121 Selecting system type: orgonize
+[32mINFO    [0m pages.base_page:events_page.py:129 Connected: True
+[32mINFO    [0m pages.base_page:events_page.py:130 Disabled: None
+[32mINFO    [0m pages.base_page:events_page.py:131 Pointer Events: auto
+[32mINFO    [0m pages.base_page:events_page.py:132 Bounding Box: {'x': 81, 'y': 613, 'width': 722, 'height': 76}
+[32mINFO    [0m pages.base_page:events_page.py:153 Selecting event type: public
+[32mINFO    [0m pages.base_page:events_page.py:169 Selecting communication type: notice-board
+[32mINFO    [0m pages.base_page:events_page.py:185 Enable Event Sharing
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:104 Closing page
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:82 Closing browser context
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:34 Closing browser

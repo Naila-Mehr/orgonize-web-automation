@@ -1,0 +1,1 @@
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:22 Starting chromium browser
