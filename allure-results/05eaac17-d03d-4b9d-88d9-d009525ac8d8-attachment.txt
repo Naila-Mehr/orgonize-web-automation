@@ -1,0 +1,4 @@
+2026-07-20 13:25:47 - pages.base_page - INFO - Opening Avatar dropdown
+2026-07-20 13:25:50 - pages.base_page - INFO - Click Switch Accounts
+2026-07-20 13:25:50 - pages.base_page - INFO - Clicking business and letting Angular handle state internally
+2026-07-20 13:25:53 - pages.base_page - INFO - Verifying Dashboard title visibility

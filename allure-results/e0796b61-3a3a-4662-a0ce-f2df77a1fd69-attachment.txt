@@ -1,0 +1,6 @@
+2026-07-22 00:44:21 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-07-22 00:44:22 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-07-22 00:44:22 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-07-22 00:44:22 - pages.base_page - INFO - Opening Avatar dropdown
+2026-07-22 00:44:44 - conftest - ERROR - Test failed: test_business_login
+2026-07-22 00:44:44 - conftest - ERROR - Failed to capture screenshot: Page.screenshot: Target page, context or browser has been closed

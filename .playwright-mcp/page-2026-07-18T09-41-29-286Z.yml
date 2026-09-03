@@ -1,0 +1,35 @@
+- generic [ref=f2e1147]:
+  - button [ref=f2e1148] [cursor=pointer]
+  - generic [ref=f2e1151]:
+    - generic [ref=f2e1152]:
+      - generic [ref=f2e1153]: Free
+      - generic [ref=f2e1156]:
+        - generic [ref=f2e1157]: Create your Events using Orgonize System
+        - generic [ref=f2e1158]: Keep 100% of your Ticket Income & Booking Fee
+        - generic [ref=f2e1159]:
+          - generic [ref=f2e1160]:
+            - paragraph [ref=f2e1161]: Paid Tickets, Free Tickets, Free Events, Promotional Tickets, Vip & Guest Passes
+            - paragraph [ref=f2e1165]: Pipeline payouts via Stripe
+            - paragraph [ref=f2e1169]: Free ticket scanning system
+            - paragraph [ref=f2e1173]: Detailed guest analytics and insights
+          - generic [ref=f2e1177]:
+            - paragraph [ref=f2e1178]: Free event competitions to boost event and gain followers
+            - paragraph [ref=f2e1182]: Chat rooms Or Notice Board to build hype
+            - paragraph [ref=f2e1186]: Easy event sharing that spreads fast
+            - paragraph [ref=f2e1190]: Built in marketing tools to drive sales
+      - button "Create Your Event" [ref=f2e1195] [cursor=pointer]
+    - generic [ref=f2e1196]:
+      - generic [ref=f2e1197]: 6 Listings Left
+      - generic [ref=f2e1200]:
+        - generic [ref=f2e1201]: List your Events using Other Ticket Providers
+        - generic [ref=f2e1202]: Link Eventbrite, Dice or any Other Ticket Platform
+        - generic [ref=f2e1203]:
+          - paragraph [ref=f2e1204]: Direct Link To Your Ticket Provider
+          - paragraph [ref=f2e1208]: Listed In App & Website
+          - paragraph [ref=f2e1212]: Impression & Sharing Analytics
+          - paragraph [ref=f2e1216]: Event Sharing
+          - paragraph [ref=f2e1220]: Free Event Competition
+          - paragraph [ref=f2e1224]: Event Chat Rooms
+      - generic [ref=f2e1230]:
+        - button "Purchase More" [ref=f2e1231] [cursor=pointer]
+        - button "List Your Event" [ref=f2e1232] [cursor=pointer]

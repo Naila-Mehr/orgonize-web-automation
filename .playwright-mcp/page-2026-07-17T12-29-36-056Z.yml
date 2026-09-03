@@ -1,0 +1,10 @@
+- generic [ref=f5e4]:
+  - img "Img" [ref=f5e6]
+  - generic [ref=f5e7]:
+    - generic [ref=f5e9]:
+      - img "Img" [ref=f5e10]
+      - paragraph [ref=f5e12]: Looks Like You’re Lost
+      - paragraph [ref=f5e14]: The Page You’re Looking For Is Not Available
+    - generic [ref=f5e15]:
+      - img "Img" [ref=f5e16]
+      - button "Go Home" [ref=f5e17] [cursor=pointer]

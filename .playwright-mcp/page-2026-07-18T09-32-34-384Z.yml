@@ -1,0 +1,140 @@
+- generic [ref=f1e4]:
+  - banner:
+    - banner [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - generic [ref=f1e7]:
+          - img "Logo" [ref=f1e8] [cursor=pointer]
+          - button "Img Search Events, Host, Type" [ref=f1e11]:
+            - img "Img" [ref=f1e12]
+            - generic [ref=f1e13]: Search Events, Host, Type
+        - generic [ref=f1e14]:
+          - button "Become an Organiser" [ref=f1e15] [cursor=pointer]
+          - img "sidebar" [ref=f1e20] [cursor=pointer]
+  - main [ref=f1e21]:
+    - main [ref=f1e24]:
+      - generic [ref=f1e27]:
+        - generic [ref=f1e28]:
+          - heading "Supercharge Your Social Life." [level=1] [ref=f1e29]
+          - paragraph [ref=f1e30]: Discover events, enter competitions, and plan with friends. Reserve tickets for friends, and the price you see is the price you pay.
+        - generic [ref=f1e31]:
+          - button "Find your Event" [ref=f1e32] [cursor=pointer]
+          - button "Organize your Event" [ref=f1e33] [cursor=pointer]
+      - generic [ref=f1e39]:
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]: Competitions On Orgonize in
+          - button "Ireland" [ref=f1e45] [cursor=pointer]
+        - paragraph [ref=f1e50]: Win concert tickets, nights out, and unforgettable experiences
+      - heading "We know what's happening around you, and we make it easy to turn it into plans. Discover events, see who's going, and join the event chat before you arrive. Invite friends, reserve tickets, send tickets, then just show up." [level=2] [ref=f1e175]:
+        - generic [ref=f1e176]: We
+        - generic [ref=f1e177]: know
+        - generic [ref=f1e178]: what's
+        - generic [ref=f1e179]: happening
+        - generic [ref=f1e180]: around
+        - generic [ref=f1e181]: you,
+        - generic [ref=f1e182]: and
+        - generic [ref=f1e183]: we
+        - generic [ref=f1e184]: make
+        - generic [ref=f1e185]: it
+        - generic [ref=f1e186]: easy
+        - generic [ref=f1e187]: to
+        - generic [ref=f1e188]: turn
+        - generic [ref=f1e189]: it
+        - generic [ref=f1e190]: into
+        - generic [ref=f1e191]: plans.
+        - generic [ref=f1e192]: Discover
+        - generic [ref=f1e193]: events,
+        - generic [ref=f1e194]: see
+        - generic [ref=f1e195]: who's
+        - generic [ref=f1e196]: going,
+        - generic [ref=f1e197]: and
+        - generic [ref=f1e198]: join
+        - generic [ref=f1e199]: the
+        - generic [ref=f1e200]: event
+        - generic [ref=f1e201]: chat
+        - generic [ref=f1e202]: before
+        - generic [ref=f1e203]: you
+        - generic [ref=f1e204]: arrive.
+        - generic [ref=f1e205]: Invite
+        - generic [ref=f1e206]: friends,
+        - generic [ref=f1e207]: reserve
+        - generic [ref=f1e208]: tickets,
+        - generic [ref=f1e209]: send
+        - generic [ref=f1e210]: tickets,
+        - generic [ref=f1e211]: then
+        - generic [ref=f1e212]: just
+        - generic [ref=f1e213]: show
+        - generic [ref=f1e214]: up.
+      - generic [ref=f1e215]:
+        - generic [ref=f1e216]:
+          - img "App" [ref=f1e217]
+          - generic [ref=f1e218]:
+            - img "QR Code" [ref=f1e221]
+            - generic [ref=f1e222]: Scan to Download
+        - generic [ref=f1e223]:
+          - generic [ref=f1e224]:
+            - heading "The Social App That Makes You Social." [level=2] [ref=f1e225]
+            - paragraph [ref=f1e226]: Discover events, see who’s going, and connect before you arrive. Book tickets, chat with friends, enter competitions, and make every outing bigger.
+          - generic [ref=f1e227]:
+            - generic [ref=f1e228]: Live Event Map
+            - generic [ref=f1e230]: Event Chat Rooms
+            - generic [ref=f1e232]: Find Or Make New Friends
+            - generic [ref=f1e234]: Reserve & Transfer Tickets
+            - generic [ref=f1e236]: Win Competitions
+            - generic [ref=f1e238]: Group Plans
+            - generic [ref=f1e240]: Invite And Share
+            - generic [ref=f1e242]: See Who’s Going
+            - generic [ref=f1e244]: Create Personal Events
+  - contentinfo [ref=f1e246]:
+    - contentinfo [ref=f1e249]:
+      - generic [ref=f1e250]:
+        - generic [ref=f1e251]:
+          - img "Orgonize" [ref=f1e252] [cursor=pointer]
+          - paragraph [ref=f1e253]: The Orgonize logo is a registered trademark of Orgonize Media Ltd. The word "Orgonize" is a registered trademark of Orgonize Media Ltd.
+          - paragraph [ref=f1e254]: © 2026 Orgonize Media Ltd
+          - generic [ref=f1e255]:
+            - link [ref=f1e256] [cursor=pointer]:
+              - /url: https://www.facebook.com/OrgonizeEvents/
+              - img "Facebook" [ref=f1e257]
+            - link [ref=f1e258] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@orgonize
+              - img "TikTok" [ref=f1e259]
+            - link [ref=f1e260] [cursor=pointer]:
+              - /url: https://www.instagram.com/orgonize_events/
+              - img "Instagram" [ref=f1e261]
+            - link [ref=f1e262] [cursor=pointer]:
+              - /url: http://linkedin.com/company/orgonizeapp/
+              - img "LinkedIn" [ref=f1e263]
+        - generic [ref=f1e264]:
+          - generic [ref=f1e265]:
+            - heading "Navigation" [level=4] [ref=f1e267]
+            - list [ref=f1e268]:
+              - listitem [ref=f1e269]:
+                - link "Events" [ref=f1e270] [cursor=pointer]:
+                  - /url: /events
+              - listitem [ref=f1e271]:
+                - link "Competitions" [ref=f1e272] [cursor=pointer]:
+                  - /url: /competitions
+              - listitem [ref=f1e273]:
+                - link "Promoters & Venues" [ref=f1e274] [cursor=pointer]:
+                  - /url: /promoters-venues
+              - listitem [ref=f1e275]: Become an Organiser
+              - listitem [ref=f1e276]: Log in / Signup
+              - listitem [ref=f1e277]: Get the App
+          - generic [ref=f1e278]:
+            - heading "Information" [level=4] [ref=f1e280]
+            - list [ref=f1e281]:
+              - listitem [ref=f1e282]:
+                - link "Privacy Policy" [ref=f1e283] [cursor=pointer]:
+                  - /url: /privacy-policy
+              - listitem [ref=f1e284]:
+                - link "Terms & Conditions" [ref=f1e285] [cursor=pointer]:
+                  - /url: /terms-and-conditions
+              - listitem [ref=f1e286]:
+                - link "FAQs" [ref=f1e287] [cursor=pointer]:
+                  - /url: /faqs
+              - listitem [ref=f1e288]:
+                - link "Contact Support" [ref=f1e289] [cursor=pointer]:
+                  - /url: mailto:support@orgonize.com
+          - generic [ref=f1e290]:
+            - img "QR Code" [ref=f1e292]
+            - paragraph [ref=f1e293]: Scan to download the app

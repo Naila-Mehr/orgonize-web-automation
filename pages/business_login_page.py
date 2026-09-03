@@ -9,17 +9,12 @@ class BusinessLoginPage(BasePage):
         # Passes the page instance to the BasePage parent class
         super().__init__(page)
 
-        # --- Locators ---
-        # Fixed: Changed "page" usage consistently across the constructor
-        # Finds a button that contains an image with that exact alt text
-        self.user_avatar_button =page.get_by_role("button", name="User Avatar")
+        # --- Business login Locators ---
+        self.user_avatar_button = page.locator('button:has(img[alt*="Avatar"])')
         self.switch_accounts_menu = page.get_by_text("Switch Accounts")
-        # self.business_account_button = page.locator("button:has(img[alt='User Avatar'])")
-        self.business = page.get_by_role("option",name="Aesthetic")
+        self.business = page.get_by_text("Aesthetic", exact=True)
         self.dashboard_title = page.get_by_text("Global Overview", exact=True)
         self.go_to_dashboard_option = page.get_by_text("Go to Dashboard")
-
-    import re
 
     def select_business(self):
         # 1. Open account menu

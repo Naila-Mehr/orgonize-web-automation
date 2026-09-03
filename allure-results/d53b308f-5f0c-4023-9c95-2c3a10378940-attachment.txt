@@ -1,0 +1,2 @@
+2026-07-18 15:40:18 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-07-18 15:40:22 - pages.base_page - INFO - Opening Avatar dropdown

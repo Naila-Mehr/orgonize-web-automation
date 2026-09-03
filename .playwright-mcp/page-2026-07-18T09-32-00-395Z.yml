@@ -1,0 +1,32 @@
+- generic [ref=e363]:
+  - generic [ref=e364]:
+    - img "Logo" [ref=e366] [cursor=pointer]
+    - generic [ref=e367] [cursor=pointer]:
+      - img "Img" [ref=e368]
+      - paragraph [ref=e369]: Go to Events Page
+  - generic [ref=e373]:
+    - generic [ref=e374]:
+      - generic [ref=e375]:
+        - paragraph [ref=e376]: Become an Organizer
+        - paragraph [ref=e377]: Become an organizer to create events, run competitions, and much more
+      - generic [ref=e379]:
+        - generic [ref=e380]:
+          - button "Select Country" [ref=e383] [cursor=pointer]:
+            - generic [ref=e384]:
+              - img "Flag" [ref=e385]
+              - paragraph [ref=e387]: Pakistan
+          - textbox [ref=e388]: "+92"
+        - generic [ref=e389]:
+          - checkbox "Stay Logged In" [ref=e391] [cursor=pointer]
+          - generic [ref=e392]: Stay Logged In
+      - button "Log In/ Sign Up" [disabled] [ref=e394]
+    - paragraph [ref=e397]:
+      - text: By logging-in / signing-up you agree to our
+      - link "Terms & Conditions" [ref=e398] [cursor=pointer]:
+        - /url: /terms-and-conditions
+      - link "Privacy Policy" [ref=e399] [cursor=pointer]:
+        - /url: /privacy-policy
+      - text: . Need help?
+      - link "Contact Us" [ref=e400] [cursor=pointer]:
+        - /url: mailto:support@orgonize.com
+      - text: .

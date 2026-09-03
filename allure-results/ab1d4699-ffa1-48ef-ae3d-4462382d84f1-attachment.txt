@@ -1,0 +1,9 @@
+2026-07-22 00:07:12 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-07-22 00:07:13 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-07-22 00:07:13 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-07-22 00:07:13 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-07-22 00:07:33 - pages.base_page - INFO - Opening Avatar dropdown
+2026-07-22 00:07:34 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-07-22 00:07:34 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-07-22 00:07:38 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-07-22 00:07:38 - conftest - ERROR - Failed to capture screenshot: Page.screenshot: Target page, context or browser has been closed

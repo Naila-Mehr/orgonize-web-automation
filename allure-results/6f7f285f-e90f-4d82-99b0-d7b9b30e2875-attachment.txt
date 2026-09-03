@@ -1,0 +1,10 @@
+2026-07-18 17:18:56 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-07-18 17:18:57 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-07-18 17:18:57 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-07-18 17:18:57 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-07-18 17:19:02 - pages.base_page - INFO - Opening Avatar dropdown
+2026-07-18 17:19:03 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-07-18 17:19:03 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-07-18 17:19:09 - fixtures.browser_fixture - INFO - Closing page
+2026-07-18 17:19:09 - fixtures.browser_fixture - INFO - Closing browser context
+2026-07-18 17:19:09 - fixtures.browser_fixture - INFO - Closing browser

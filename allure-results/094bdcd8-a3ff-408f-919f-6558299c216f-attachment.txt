@@ -1,0 +1,16 @@
+2026-07-21 10:28:15 - pages.base_page - INFO - Navigating to Events page
+2026-07-21 10:28:16 - pages.base_page - INFO - Selecting system type: orgonize
+2026-07-21 10:28:16 - pages.base_page - INFO - Connected: True
+2026-07-21 10:28:16 - pages.base_page - INFO - Disabled: False
+2026-07-21 10:28:16 - pages.base_page - INFO - Pointer Events: auto
+2026-07-21 10:28:16 - pages.base_page - INFO - Bounding Box: {'x': 643.9453125, 'y': 631, 'width': 133.0546875, 'height': 40}
+2026-07-21 10:28:46 - pages.base_page - WARNING - Expected URL did not update after orgonize event selection; falling back to UI assertions.
+2026-07-21 10:28:46 - pages.base_page - INFO - No explicit public/private event type selection step detected; continuing with the next flow.
+2026-07-21 10:28:46 - pages.base_page - INFO - Selecting event type: public
+2026-07-21 10:28:46 - pages.base_page - INFO - No explicit Public/Private event type selection step available; skipping event type selection.
+2026-07-21 10:28:46 - pages.base_page - INFO - Selecting communication type: notice-board
+2026-07-21 10:28:51 - conftest - ERROR - Test failed: test_event_creation[event0]
+2026-07-21 10:28:52 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_event_creation[event0].png
+2026-07-21 10:28:52 - fixtures.browser_fixture - INFO - Closing page
+2026-07-21 10:28:52 - fixtures.browser_fixture - INFO - Closing browser context
+2026-07-21 10:28:52 - fixtures.browser_fixture - INFO - Closing browser

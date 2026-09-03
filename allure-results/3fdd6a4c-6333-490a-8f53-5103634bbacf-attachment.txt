@@ -1,0 +1,6 @@
+INFO     fixtures.browser_fixture:browser_fixture.py:22 Starting chromium browser
+INFO     fixtures.browser_fixture:browser_fixture.py:49 Creating browser context with desktop configurations
+INFO     fixtures.browser_fixture:browser_fixture.py:97 Creating page with base URL: https://staging.orgonize.com/
+INFO     pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+INFO     pages.base_page:login_page.py:67 Opening Avatar dropdown
+INFO     pages.base_page:login_page.py:77 Selecting Pakistan as country code

@@ -1,0 +1,21 @@
+2026-09-03 15:06:22 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-09-03 15:06:25 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-09-03 15:06:25 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-09-03 15:06:26 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-03 15:06:46 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-03 15:06:46 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-03 15:06:47 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-09-03 15:06:47 - pages.base_page - INFO - Setting 'Stay Logged In' checkbox to: True
+2026-09-03 15:06:47 - pages.base_page - INFO - Clicking Log In / Sign Up submission button
+2026-09-03 15:06:48 - pages.base_page - INFO - Submitting 6-digit OTP code sequentially
+2026-09-03 15:06:48 - pages.base_page - INFO - Verifying 'logged in successfully' snackbar appearance.
+2026-09-03 15:06:50 - conftest - INFO - User successfully logged in
+2026-09-03 15:06:50 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-03 15:06:53 - pages.base_page - INFO - Click Switch Accounts
+2026-09-03 15:06:53 - pages.base_page - INFO - Clicking business and letting Angular handle state internally
+2026-09-03 15:06:56 - pages.base_page - INFO - Verifying Dashboard title visibility
+2026-09-03 15:06:56 - conftest - INFO - Business selected successfully
+2026-09-03 15:06:56 - tests.regression.test_generated_event - INFO - Test: Complete event creation workflow
+2026-09-03 15:06:56 - pages.base_page - INFO - Checking if event creation page is visible
+2026-09-03 15:07:01 - conftest - ERROR - Test failed: test_complete_event_creation_workflow
+2026-09-03 15:07:01 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_complete_event_creation_workflow.png

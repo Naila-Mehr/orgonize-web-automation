@@ -1,0 +1,37 @@
+- generic [ref=e95]:
+  - button [ref=e96] [cursor=pointer]
+  - generic [ref=e99]:
+    - generic [ref=e100]:
+      - generic [ref=e101]: Free
+      - generic [ref=e104]:
+        - generic [ref=e105]: Create your Events using Orgonize System
+        - generic [ref=e106]: Keep 100% of your Ticket Income & Booking Fee
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - paragraph [ref=e109]: Paid Tickets, Free Tickets, Free Events, Promotional Tickets, Vip & Guest Passes
+            - paragraph [ref=e113]: Pipeline payouts via Stripe
+            - paragraph [ref=e117]: Free ticket scanning system
+            - paragraph [ref=e121]: Detailed guest analytics and insights
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: Free event competitions to boost event and gain followers
+            - paragraph [ref=e130]: Chat rooms Or Notice Board to build hype
+            - paragraph [ref=e134]: Easy event sharing that spreads fast
+            - paragraph [ref=e138]: Built in marketing tools to drive sales
+      - button "Create Your Event" [ref=e143] [cursor=pointer]
+    - generic [ref=e144]:
+      - generic [ref=e146]:
+        - generic [ref=e147]: $0.00
+        - generic [ref=e148]: per Listing + VAT
+      - generic [ref=e149]:
+        - generic [ref=e150]: List your Events using Other Ticket Providers
+        - generic [ref=e151]: Link Eventbrite, Dice or any Other Ticket Platform
+        - generic [ref=e152]:
+          - paragraph [ref=e153]: Direct Link To Your Ticket Provider
+          - paragraph [ref=e157]: Listed In App & Website
+          - paragraph [ref=e161]: Impression & Sharing Analytics
+          - paragraph [ref=e165]: Event Sharing
+          - paragraph [ref=e169]: Free Event Competition
+          - paragraph [ref=e173]: Event Chat Rooms
+      - generic [ref=e178]:
+        - paragraph [ref=e179]: Purchase listings in the next screen
+        - button "List Your Event" [ref=e180] [cursor=pointer]

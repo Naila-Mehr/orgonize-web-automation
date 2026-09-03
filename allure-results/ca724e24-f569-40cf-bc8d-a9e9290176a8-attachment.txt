@@ -1,0 +1,4 @@
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:22 Starting chromium browser
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:49 Creating browser context with desktop configurations
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:97 Creating page with base URL: https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:business_login_page.py:21 Opening Avatar dropdown

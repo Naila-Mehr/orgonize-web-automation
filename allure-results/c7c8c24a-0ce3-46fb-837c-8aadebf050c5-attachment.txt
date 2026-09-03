@@ -1,0 +1,6 @@
+2026-07-22 00:12:42 - pages.base_page - INFO - Navigating to Events page
+2026-07-22 00:12:42 - conftest - ERROR - Test failed: test_event_creation[event0]
+2026-07-22 00:12:42 - conftest - ERROR - Failed to capture screenshot: Page.screenshot: Target page, context or browser has been closed
+2026-07-22 00:12:42 - fixtures.browser_fixture - INFO - Closing page
+2026-07-22 00:12:42 - fixtures.browser_fixture - INFO - Closing browser context
+2026-07-22 00:12:42 - fixtures.browser_fixture - INFO - Closing browser

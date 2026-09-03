@@ -1,0 +1,3 @@
+2026-07-22 00:47:51 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-07-22 00:47:52 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-07-22 00:47:52 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/

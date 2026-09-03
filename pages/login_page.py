@@ -2,6 +2,7 @@
 Login page object for guest/user authentication.
 """
 
+import re
 from playwright.sync_api import Page, expect
 from pages.base_page import BasePage
 from utils import TEST_DATA
@@ -25,11 +26,11 @@ class LoginPage(BasePage):
         self.user_avatar = page.get_by_role("button", name="User Avatar")
 
         self.country_picker = page.get_by_test_id("country-picker-button")
-        self.country_search_input = page.get_by_test_id("country-search-input")
+        self.country_search_input = page.locator('[data-testid="country-search-input"]')
 
         self.country_option = page.get_by_role(
             "option",
-            name="pakistan"
+            name=re.compile(r"Pakistan", re.I),
         )
 
         self.PHONE_INPUT =page.locator("[formcontrolname='PhoneNumber']")
@@ -38,10 +39,7 @@ class LoginPage(BasePage):
             "checkbox" , name = "Stay Logged In"
         )
 
-        self.LOGIN_SIGNUP_BTN = page.get_by_role(
-            "button",
-            name="Log In/ Sign Up"
-        )
+        self.LOGIN_SIGNUP_BTN = page.get_by_role("button", name="Log In/ Sign Up")
 
         self.SUCCESS_SNACKBAR = page.get_by_text(
             "Logged in successfully",
@@ -77,17 +75,29 @@ class LoginPage(BasePage):
 
         self.guest_avatar.click(delay = 500)
 
-    def select_pakistan_country_code(self,country) -> None:
+    def select_pakistan_country_code(self, country: str = "Pakistan") -> None:
         """Select Pakistan country code."""
         self.logger.info("Selecting Pakistan as country code")
 
+        current_value = self.PHONE_INPUT.input_value()
+        if current_value.startswith("+92"):
+            self.logger.info("Pakistan code already selected")
+            return
+
+        expect(self.country_picker).to_be_visible()
         self.country_picker.click()
-        expect(self.country_search_input).to_be_visible()
-        self.country_search_input.press_sequentially(country, delay=80)
+
+        if self.country_search_input and self.country_search_input.is_visible():
+            self.country_search_input.fill(country)
+            self.country_search_input.press("Enter")
+
+        expect(self.country_option).to_be_visible(timeout=10000)
         self.country_option.click()
 
-        # Wait until Angular populates +92
-        expect(self.PHONE_INPUT).to_have_value("+92" , timeout = 5000)
+        expect(self.PHONE_INPUT).to_have_value(
+            re.compile(r"^\+92"),
+            timeout=10000,
+        )
 
     def enter_phone_number(self):
         self.logger.info(f"Appending phone number: {self.phone_number}")
@@ -191,6 +201,7 @@ class LoginPage(BasePage):
         self.click_login_submit()
         self.submit_otp_code()
         self.verify_login_success_snackbar()
+    
         # Pass the element locator inside expect, not just the string!
 
 

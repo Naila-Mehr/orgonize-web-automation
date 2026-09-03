@@ -1,0 +1,181 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e4]:
+    - banner [ref=f2e5]:
+      - generic [ref=f2e6]:
+        - button [ref=f2e360]:
+          - generic [ref=f2e13]: Search Events, Host, Type
+        - button [ref=f2e362] [cursor=pointer]: Become an Organiser
+    - main [ref=f2e21]:
+      - main [ref=f2e24]:
+        - generic [ref=f2e27]:
+          - generic [ref=f2e28]:
+            - heading [level=1] [ref=f2e364]: Supercharge Your Social Life.
+            - paragraph [ref=f2e30]: Discover events, enter competitions, and plan with friends. Reserve tickets for friends, and the price you see is the price you pay.
+          - generic [ref=f2e31]:
+            - button [ref=f2e365] [cursor=pointer]: Find your Event
+            - button [ref=f2e366] [cursor=pointer]: Organize your Event
+        - generic [ref=f2e295]:
+          - generic [ref=f2e296]:
+            - generic [ref=f2e297]:
+              - generic [ref=f2e298]:
+                - text: Top Trending Events in
+                - button [ref=f2e367] [cursor=pointer]:
+                  - generic [ref=f2e302]: Ireland
+              - paragraph [ref=f2e306]: The events everyone in Ireland is checking out right now.
+            - button [ref=f2e368] [cursor=pointer]: Browse All Events
+          - generic [ref=f2e309]:
+            - generic [ref=f2e310] [cursor=pointer]: "1"
+            - generic [ref=f2e316] [cursor=pointer]: "2"
+            - generic [ref=f2e322] [cursor=pointer]: "3"
+        - generic [ref=f2e330]:
+          - generic [ref=f2e331]:
+            - generic [ref=f2e332]:
+              - generic [ref=f2e333]:
+                - text: Orgonize Recommends in
+                - button [ref=f2e372] [cursor=pointer]:
+                  - generic [ref=f2e338]: Ireland
+              - paragraph [ref=f2e342]: The ones to watch, the ones to book.
+            - button [ref=f2e373] [cursor=pointer]: Browse All Events
+          - generic [ref=f2e353] [cursor=pointer]:
+            - paragraph [ref=f2e354]: By Discover
+            - paragraph [ref=f2e355]: Outdoor Meetup
+            - paragraph [ref=f2e357]: Wed 10 Jun, ireland
+            - paragraph [ref=f2e358]: Free Tickets
+        - heading [level=2] [ref=f2e375]:
+          - generic [ref=f2e176]: We
+          - generic [ref=f2e177]: know
+          - generic [ref=f2e178]: what's
+          - generic [ref=f2e179]: happening
+          - generic [ref=f2e180]: around
+          - generic [ref=f2e181]: you,
+          - generic [ref=f2e182]: and
+          - generic [ref=f2e183]: we
+          - generic [ref=f2e184]: make
+          - generic [ref=f2e185]: it
+          - generic [ref=f2e186]: easy
+          - generic [ref=f2e187]: to
+          - generic [ref=f2e188]: turn
+          - generic [ref=f2e189]: it
+          - generic [ref=f2e190]: into
+          - generic [ref=f2e191]: plans.
+          - generic [ref=f2e192]: Discover
+          - generic [ref=f2e193]: events,
+          - generic [ref=f2e194]: see
+          - generic [ref=f2e195]: who's
+          - generic [ref=f2e196]: going,
+          - generic [ref=f2e197]: and
+          - generic [ref=f2e198]: join
+          - generic [ref=f2e199]: the
+          - generic [ref=f2e200]: event
+          - generic [ref=f2e201]: chat
+          - generic [ref=f2e202]: before
+          - generic [ref=f2e203]: you
+          - generic [ref=f2e204]: arrive.
+          - generic [ref=f2e205]: Invite
+          - generic [ref=f2e206]: friends,
+          - generic [ref=f2e207]: reserve
+          - generic [ref=f2e208]: tickets,
+          - generic [ref=f2e209]: send
+          - generic [ref=f2e210]: tickets,
+          - generic [ref=f2e211]: then
+          - generic [ref=f2e212]: just
+          - generic [ref=f2e213]: show
+          - generic [ref=f2e214]: up.
+        - generic [ref=f2e215]:
+          - generic [ref=f2e216]: Scan to Download
+          - generic [ref=f2e223]:
+            - generic [ref=f2e224]:
+              - heading [level=2] [ref=f2e378]: The Social App That Makes You Social.
+              - paragraph [ref=f2e226]: Discover events, see who’s going, and connect before you arrive. Book tickets, chat with friends, enter competitions, and make every outing bigger.
+            - generic [ref=f2e227]:
+              - generic [ref=f2e228]: Live Event Map
+              - generic [ref=f2e230]: Event Chat Rooms
+              - generic [ref=f2e232]: Find Or Make New Friends
+              - generic [ref=f2e234]: Reserve & Transfer Tickets
+              - generic [ref=f2e236]: Win Competitions
+              - generic [ref=f2e238]: Group Plans
+              - generic [ref=f2e240]: Invite And Share
+              - generic [ref=f2e242]: See Who’s Going
+              - generic [ref=f2e244]: Create Personal Events
+    - contentinfo [ref=f2e246]:
+      - contentinfo [ref=f2e249]:
+        - generic [ref=f2e250]:
+          - generic [ref=f2e251]:
+            - paragraph [ref=f2e253]: The Orgonize logo is a registered trademark of Orgonize Media Ltd. The word "Orgonize" is a registered trademark of Orgonize Media Ltd.
+            - paragraph [ref=f2e254]: © 2026 Orgonize Media Ltd
+            - generic [ref=f2e255]:
+              - link [ref=f2e380] [cursor=pointer]:
+                - /url: https://www.facebook.com/OrgonizeEvents/
+              - link [ref=f2e382] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@orgonize
+              - link [ref=f2e384] [cursor=pointer]:
+                - /url: https://www.instagram.com/orgonize_events/
+              - link [ref=f2e386] [cursor=pointer]:
+                - /url: http://linkedin.com/company/orgonizeapp/
+          - generic [ref=f2e264]:
+            - generic [ref=f2e265]:
+              - heading [level=4] [ref=f2e388]: Navigation
+              - list [ref=f2e268]:
+                - listitem [ref=f2e269]:
+                  - link [ref=f2e389] [cursor=pointer]:
+                    - /url: /events
+                    - text: Events
+                - listitem [ref=f2e271]:
+                  - link [ref=f2e390] [cursor=pointer]:
+                    - /url: /competitions
+                    - text: Competitions
+                - listitem [ref=f2e273]:
+                  - link [ref=f2e391] [cursor=pointer]:
+                    - /url: /promoters-venues
+                    - text: Promoters & Venues
+                - listitem [ref=f2e275]: Become an Organiser
+                - listitem [ref=f2e276]: Log in / Signup
+                - listitem [ref=f2e277]: Get the App
+            - generic [ref=f2e278]:
+              - heading [level=4] [ref=f2e392]: Information
+              - list [ref=f2e281]:
+                - listitem [ref=f2e282]:
+                  - link [ref=f2e393] [cursor=pointer]:
+                    - /url: /privacy-policy
+                    - text: Privacy Policy
+                - listitem [ref=f2e284]:
+                  - link [ref=f2e394] [cursor=pointer]:
+                    - /url: /terms-and-conditions
+                    - text: Terms & Conditions
+                - listitem [ref=f2e286]:
+                  - link [ref=f2e395] [cursor=pointer]:
+                    - /url: /faqs
+                    - text: FAQs
+                - listitem [ref=f2e288]:
+                  - link [ref=f2e396] [cursor=pointer]:
+                    - /url: mailto:support@orgonize.com
+                    - text: Contact Support
+            - paragraph [ref=f2e293]: Scan to download the app
+  - dialog [ref=f2e401]:
+    - generic [ref=f2e405]:
+      - button [ref=f2e406] [cursor=pointer]:
+        - img "close" [ref=f2e407]
+      - generic [ref=f2e408]:
+        - generic [ref=f2e409]:
+          - paragraph [ref=f2e410]: Login/Signup
+          - paragraph [ref=f2e411]: Experience the full event journey
+        - generic [ref=f2e413]:
+          - generic [ref=f2e414]:
+            - button "Select Country" [ref=f2e417] [cursor=pointer]:
+              - generic [ref=f2e419]:
+                - paragraph
+            - textbox [ref=f2e420]: "+923145391827"
+          - generic [ref=f2e421]:
+            - checkbox "Stay Logged In" [checked] [active] [ref=f2e423] [cursor=pointer]
+            - generic [ref=f2e424]: Stay Logged In
+        - button "Log In/ Sign Up" [ref=f2e426] [cursor=pointer]
+      - paragraph [ref=f2e429]:
+        - text: By logging-in / signing-up you agree to our
+        - link "Terms & Conditions" [ref=f2e430] [cursor=pointer]:
+          - /url: /terms-and-conditions
+        - link "Privacy Policy" [ref=f2e431] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: . Need help?
+        - link "Contact Us" [ref=f2e432] [cursor=pointer]:
+          - /url: mailto:support@orgonize.com
+        - text: .

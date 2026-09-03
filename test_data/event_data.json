@@ -8,11 +8,14 @@
     },
     "details": {
       "name": "AI Innovation Summit 2026",
-      "about": "A deep dive into advanced automation and neural networks.",
-      "contact": "events@techcorp.com"
+      "description": "A deep dive into advanced automation and neural networks.",
+      "category": "Acid Techno",
+       "capacity": "500",
+       "age": "18"
     },
     "location_and_currency": {
-      "venue": "Silicon Center, Hall 5",
+      "venue": "Islamabad Convention Center",
+      "adress" : "islamabad, Pakistan",
       "currency": "USD",
       "ticket_price": "299"
     }

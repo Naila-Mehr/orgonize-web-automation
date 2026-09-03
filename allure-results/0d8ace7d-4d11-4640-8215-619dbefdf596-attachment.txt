@@ -1,0 +1,11 @@
+INFO     pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+INFO     pages.base_page:login_page.py:70 Opening Avatar dropdown
+INFO     pages.base_page:login_page.py:80 Selecting Pakistan as country code
+INFO     pages.base_page:login_page.py:103 Appending phone number: 3145391827
+INFO     pages.base_page:login_page.py:139 Setting 'Stay Logged In' checkbox to: True
+INFO     pages.base_page:login_page.py:152 Clicking Log In / Sign Up submission button
+INFO     pages.base_page:login_page.py:173 Submitting 6-digit OTP code sequentially
+INFO     pages.base_page:login_page.py:186 Verifying 'logged in successfully' snackbar appearance.
+INFO     conftest:conftest.py:83 User successfully logged in
+INFO     tests.smoke.test_generated_event:test_generated_event.py:34 Test: Event type selection
+INFO     pages.base_page:events_page.py:113 Navigating to Events page

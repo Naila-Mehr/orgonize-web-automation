@@ -8,6 +8,7 @@ from pathlib import Path
 from fixtures.browser_fixture import browser, context, page
 from pages.login_page import LoginPage
 from pages.business_login_page import BusinessLoginPage
+from pages.generated_event_page import GeneratedEventPage
 # from pages.dashboard_page import DashboardPage
 from pages.events_page import EventsPage
 # from pages.organizer_page import OrganizerPage
@@ -55,6 +56,34 @@ def events_page(page):
     """Events page fixture (Sync)."""
     return EventsPage(page)
 
+
+
+@pytest.fixture
+def generated_event_page(page):
+    """Generated event page fixture (Sync)."""
+    return GeneratedEventPage(page)
+
+
+@pytest.fixture
+def logged_in_page(page, login_page: LoginPage):
+    """
+    Logged in page fixture (Sync).
+    
+    Completes the full login workflow and returns the page instance.
+    This fixture ensures the user is authenticated before tests run.
+    """
+    login_page.navigate()
+    login_page.complete_login_workflow()
+    logger.info("User successfully logged in")
+    return page
+@pytest.fixture
+def business_logged_in_page(logged_in_page, business_login_page):
+
+    business_login_page.select_business()
+
+    logger.info("Business selected successfully")
+
+    return logged_in_page
 
 @pytest.fixture
 def organizer_page(page):

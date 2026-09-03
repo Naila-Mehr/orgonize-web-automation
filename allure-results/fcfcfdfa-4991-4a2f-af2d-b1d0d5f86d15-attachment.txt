@@ -1,0 +1,119 @@
+[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown
+[32mINFO    [0m pages.base_page:login_page.py:80 Selecting Pakistan as country code
+[32mINFO    [0m pages.base_page:login_page.py:103 Appending phone number: 3145391827
+[32mINFO    [0m pages.base_page:login_page.py:139 Setting 'Stay Logged In' checkbox to: True
+[32mINFO    [0m pages.base_page:login_page.py:152 Clicking Log In / Sign Up submission button
+[32mINFO    [0m pages.base_page:login_page.py:173 Submitting 6-digit OTP code sequentially
+[32mINFO    [0m pages.base_page:login_page.py:186 Verifying 'logged in successfully' snackbar appearance.
+[32mINFO    [0m conftest:conftest.py:83 User successfully logged in
+[32mINFO    [0m tests.regression.test_generated_event:test_generated_event.py:68 Test: Switch communication type
+[32mINFO    [0m pages.base_page:generated_event_page.py:144 Selecting communication type: notice-board
+[33mWARNING [0m tests.regression.test_generated_event:test_generated_event.py:81 ⚠ Communication type switch error: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" with timeout 5000ms
+  - waiting for locator("[data-testid=\"communication-notice-board\"], button:has-text(\"NOTICE BOARD\")")
+
+Aria snapshot:
+- banner:
+  - banner:
+    - img "Logo"
+    - navigation:
+      - link "Events":
+        - /url: /events
+      - link "Competitions":
+        - /url: /competitions
+      - link "Promoters & Venues":
+        - /url: /promoters-venues
+    - button "Img Search Events, Host, Type":
+      - img "Img"
+      - text: Search Events, Host, Type
+    - button "Get App"
+    - button "User Avatar":
+      - img "User Avatar"
+    - img "Dropdown"
+- main:
+  - main:
+    - heading "Supercharge Your Social Life." [level=1]
+    - paragraph: Discover events, enter competitions, and plan with friends. Reserve tickets for friends, and the price you see is the price you pay.
+    - button "Find your Event"
+    - button "Organize your Event"
+    - img "Scroll left"
+    - img "Scroll left"
+    - text: Top Trending Events in
+    - button "Ireland":
+      - text: Ireland
+      - img
+    - paragraph: The events everyone in Ireland is checking out right now.
+    - button "Browse All Events"
+    - text: "1"
+    - img "forward arrow"
+    - text: "2"
+    - img "forward arrow"
+    - text: "3"
+    - img "forward arrow"
+    - text: Orgonize Recommends in
+    - button "Ireland":
+      - text: Ireland
+      - img
+    - paragraph: The ones to watch, the ones to book.
+    - button "Browse All Events"
+    - img "Event"
+    - paragraph: By Discover
+    - paragraph: Outdoor Meetup
+    - paragraph: Wed 10 Jun, ireland
+    - paragraph: Free Tickets
+    - heading "We know what's happening around you, and we make it easy to turn it into plans. Discover events, see who's going, and join the event chat before you arrive. Invite friends, reserve tickets, send tickets, then just show up." [level=2]
+    - img "App"
+    - img "QR Code"
+    - text: Scan to Download
+    - heading "The Social App That Makes You Social." [level=2]
+    - paragraph: Discover events, see who’s going, and connect before you arrive. Book tickets, chat with friends, enter competitions, and make every outing bigger.
+    - text: Live Event Map Event Chat Rooms Find Or Make New Friends Reserve & Transfer Tickets Win Competitions Group Plans Invite And Share See Who’s Going Create Personal Events
+- contentinfo:
+  - contentinfo:
+    - img "Orgonize"
+    - paragraph: The Orgonize logo is a registered trademark of Orgonize Media Ltd. The word "Orgonize" is a registered trademark of Orgonize Media Ltd.
+    - paragraph: © 2026 Orgonize Media Ltd
+    - link "Facebook":
+      - /url: https://www.facebook.com/OrgonizeEvents/
+      - img "Facebook"
+    - link "TikTok":
+      - /url: https://www.tiktok.com/@orgonize
+      - img "TikTok"
+    - link "Instagram":
+      - /url: https://www.instagram.com/orgonize_events/
+      - img "Instagram"
+    - link "LinkedIn":
+      - /url: http://linkedin.com/company/orgonizeapp/
+      - img "LinkedIn"
+    - heading "Navigation" [level=4]
+    - list:
+      - listitem:
+        - link "Events":
+          - /url: /events
+      - listitem:
+        - link "Competitions":
+          - /url: /competitions
+      - listitem:
+        - link "Promoters & Venues":
+          - /url: /promoters-venues
+      - listitem: Get the App
+    - heading "Information" [level=4]
+    - list:
+      - listitem:
+        - link "Privacy Policy":
+          - /url: /privacy-policy
+      - listitem:
+        - link "Terms & Conditions":
+          - /url: /terms-and-conditions
+      - listitem:
+        - link "FAQs":
+          - /url: /faqs
+      - listitem:
+        - link "Contact Support":
+          - /url: mailto:support@orgonize.com
+    - img "QR Code"
+    - paragraph: Scan to download the app

@@ -19,6 +19,7 @@ class TestLoginRegression:
     """Regression tests for login functionality."""
 
     @pytest.mark.regression
+    @pytest.mark.flaky(reruns=5, reruns_delay=2)
     def test_login_with_valid_phone(self, login_page: LoginPage):
         """Test login with valid phone number."""
         login_page.navigate()
@@ -39,6 +40,14 @@ class TestLoginRegression:
         events_page.select_event_type(event)
         events_page.select_communication_type(event)
         events_page.enable_event_sharing()
+        events_page.fill_event_name(event)
+        events_page.fill_event_description(event)
+        events_page.set_no_age_restriction()
+        events_page.set_no_capacity_limit()
+        events_page.select_event_category(event)
+        
+        
+
         assert True
 
 

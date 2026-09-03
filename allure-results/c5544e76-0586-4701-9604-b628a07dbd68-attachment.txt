@@ -1,0 +1,2 @@
+[32mINFO    [0m pages.base_page:business_login_page.py:21 Opening Avatar dropdown
+[32mINFO    [0m pages.base_page:business_login_page.py:25 Click Switch Accounts

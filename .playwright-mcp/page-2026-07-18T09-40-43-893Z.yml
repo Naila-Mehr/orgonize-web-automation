@@ -1,0 +1,74 @@
+- generic [ref=f2e1028]:
+  - generic [ref=f2e1032]:
+    - img "Icon Logo" [ref=f2e1035] [cursor=pointer]
+    - generic [ref=f2e1038]:
+      - generic [ref=f2e1039]:
+        - option "Dashboard" [ref=f2e1041]:
+          - generic [ref=f2e1042]:
+            - img "Img" [ref=f2e1043]
+            - listitem [ref=f2e1044] [cursor=pointer]: Dashboard
+        - option "Events" [selected] [ref=f2e1046] [cursor=pointer]:
+          - generic:
+            - img "Img" [ref=f2e1047]
+            - listitem: Events
+        - option "Competitions" [ref=f2e1049]:
+          - generic [ref=f2e1050]:
+            - img "Img" [ref=f2e1051]
+            - listitem [ref=f2e1052] [cursor=pointer]: Competitions
+        - option "Newsfeed" [ref=f2e1054]:
+          - generic [ref=f2e1055]:
+            - img "Img" [ref=f2e1056]
+            - listitem [ref=f2e1057] [cursor=pointer]: Newsfeed
+        - option "Financial Reports" [ref=f2e1059]:
+          - generic [ref=f2e1060]:
+            - img "Img" [ref=f2e1061]
+            - listitem [ref=f2e1062] [cursor=pointer]: Financial Reports
+        - option "Followers" [ref=f2e1064]:
+          - generic [ref=f2e1065]:
+            - img "Img" [ref=f2e1066]
+            - listitem [ref=f2e1067] [cursor=pointer]: Followers
+      - generic [ref=f2e1068]:
+        - paragraph [ref=f2e1069]: Help
+        - option "FAQs" [ref=f2e1070]:
+          - generic [ref=f2e1071]:
+            - img "Img" [ref=f2e1072]
+            - listitem [ref=f2e1073] [cursor=pointer]: FAQs
+        - option "Help Desk" [ref=f2e1074]:
+          - generic [ref=f2e1075]:
+            - img "Img" [ref=f2e1076]
+            - listitem [ref=f2e1077] [cursor=pointer]: Help Desk
+  - generic [ref=f2e1078]:
+    - banner [ref=f2e1080]:
+      - generic [ref=f2e1081]:
+        - generic [ref=f2e1083]:
+          - paragraph [ref=f2e1084]: Live & Upcoming Events (00)
+          - paragraph [ref=f2e1085]: Filter your events below
+        - generic [ref=f2e1086]:
+          - generic [ref=f2e1089] [cursor=pointer]:
+            - img "Img" [ref=f2e1090]
+            - img "Img" [ref=f2e1091]
+          - button [ref=f2e1092] [cursor=pointer]:
+            - paragraph [ref=f2e1093]: Wallet
+          - button [ref=f2e1095] [cursor=pointer]:
+            - img "User Avatar" [ref=f2e1097]
+            - generic [ref=f2e1098]:
+              - heading "Aesthetic" [level=2] [ref=f2e1099]
+              - paragraph [ref=f2e1100]: Business Account
+    - generic [ref=f2e1102]:
+      - generic [ref=f2e1103]:
+        - generic [ref=f2e1104]:
+          - button "Live & Upcoming" [ref=f2e1108] [cursor=pointer]
+          - button "Ended" [ref=f2e1112] [cursor=pointer]
+          - button "Draft" [ref=f2e1116] [cursor=pointer]
+          - button "Cancelled" [ref=f2e1120] [cursor=pointer]
+          - button "All" [ref=f2e1124] [cursor=pointer]
+        - generic [ref=f2e1125]:
+          - generic [ref=f2e1127] [cursor=pointer]:
+            - img "Img" [ref=f2e1128]
+            - heading "Filter" [level=3] [ref=f2e1129]
+          - generic [ref=f2e1130]:
+            - searchbox "Search Your Events" [ref=f2e1136]
+            - button "+ New Event" [ref=f2e1138] [cursor=pointer]
+      - generic [ref=f2e1140]:
+        - heading "No Live & Upcoming Events" [level=1] [ref=f2e1141]
+        - paragraph [ref=f2e1142]: There are no events to display
