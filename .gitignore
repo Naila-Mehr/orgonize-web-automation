@@ -6,6 +6,7 @@
 # Node artifact files
 node_modules/
 dist/
+videos/
 
 # Compiled Java class files
 *.class
@@ -25,6 +26,7 @@ dist/
 
 # JetBrains IDE
 .idea/
+.playwright-mcp/
 
 # Unit test reports
 TEST*.xml
