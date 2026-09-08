@@ -1,4 +1,0 @@
-2026-07-19 15:12:49 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
-2026-07-19 15:12:49 - fixtures.browser_fixture - INFO - Closing page
-2026-07-19 15:12:49 - fixtures.browser_fixture - INFO - Closing browser context
-2026-07-19 15:12:49 - fixtures.browser_fixture - INFO - Closing browser

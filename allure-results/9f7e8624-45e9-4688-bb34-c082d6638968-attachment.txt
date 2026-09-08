@@ -1,1 +1,0 @@
-[32mINFO    [0m pages.base_page:events_page.py:168 Navigating to Events page

@@ -1,9 +1,0 @@
-2026-07-18 16:21:17 - fixtures.browser_fixture - INFO - Starting chromium browser
-2026-07-18 16:21:17 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
-2026-07-18 16:21:17 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
-2026-07-18 16:21:17 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
-2026-07-18 16:21:21 - pages.base_page - INFO - Opening Avatar dropdown
-2026-07-18 16:21:22 - pages.base_page - INFO - Selecting Pakistan as country code
-2026-07-18 16:21:22 - pages.base_page - INFO - Appending phone number: 3145391827
-2026-07-18 16:21:23 - pages.base_page - INFO - Setting 'Stay Logged In' checkbox to: True
-2026-07-18 16:21:23 - pages.base_page - INFO - Clicking Log In / Sign Up submission button

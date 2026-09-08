@@ -1,9 +1,0 @@
-2026-07-22 00:05:45 - fixtures.browser_fixture - INFO - Starting chromium browser
-2026-07-22 00:05:47 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
-2026-07-22 00:05:47 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
-2026-07-22 00:05:47 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
-2026-07-22 00:06:05 - pages.base_page - INFO - Opening Avatar dropdown
-2026-07-22 00:06:06 - pages.base_page - INFO - Selecting Pakistan as country code
-2026-07-22 00:06:06 - pages.base_page - INFO - Appending phone number: 3145391827
-2026-07-22 00:06:12 - conftest - ERROR - Test failed: test_login_with_valid_phone
-2026-07-22 00:06:12 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_login_with_valid_phone.png

@@ -7,16 +7,67 @@ from pages.business_login_page import BusinessLoginPage
 # from pages.dashboard_page import DashboardPage
 from pages.events_page import EventsPage
 from utils.config import EVENT_DATA_PATH
+from utils.config import COMPETITION_DATA_PATH
 
 # from pages.organizer_page import OrganizerPage
-# from pages.competition_page import CompetitionPage
+from pages.competitions_page import CompetitionsPage
 
 def load_event_test_data():
     """Reads data using the path provided by config.py"""
     with open(EVENT_DATA_PATH, "r", encoding="utf-8") as file:
         return json.load(file)
-class TestLoginRegression:
-    """Regression tests for login functionality."""
+
+def load_competition_test_data():
+    """Reads data using the path provided by config.py"""
+    with open(COMPETITION_DATA_PATH, "r", encoding="utf-8") as file:
+        return json.load(file)
+    
+# class TestLoginRegression:
+#     """Regression tests for login functionality."""
+
+#     @pytest.mark.regression
+#     @pytest.mark.flaky(reruns=5, reruns_delay=2)
+#     def test_login_with_valid_phone(self, login_page: LoginPage):
+#         """Test login with valid phone number."""
+#         login_page.navigate()
+#         login_page.complete_login_workflow()
+#         assert True
+#     @pytest.mark.regression
+#     def test_business_login(self, business_login_page: BusinessLoginPage):
+#         """Test login with valid phone number."""
+#         business_login_page.select_business()
+#         # business_login_page.navigate_to_dashboard_url()
+#         assert True
+    # @pytest.mark.regression
+    # @pytest.mark.parametrize("event", load_event_test_data())
+    # def test_event_creation(self, events_page: EventsPage , event: dict):
+    #     """Test event  navigation."""
+    #     events_page.navigate_to_events()
+    #     events_page.select_system_type(event)
+    #     events_page.select_event_type(event)
+    #     events_page.select_communication_type(event)
+    #     events_page.enable_event_sharing()
+    #     events_page.fill_event_name(event)
+    #     events_page.fill_event_description(event)
+    #     events_page.set_no_age_restriction()
+    #     events_page.set_no_capacity_limit()
+    #     events_page.select_event_category(event)
+        
+        
+
+        assert True
+
+
+
+
+
+
+
+
+
+class TestCompetitionsRegression:
+    """Regression tests for Competitions functionality."""
+
 
     @pytest.mark.regression
     @pytest.mark.flaky(reruns=5, reruns_delay=2)
@@ -31,89 +82,57 @@ class TestLoginRegression:
         business_login_page.select_business()
         # business_login_page.navigate_to_dashboard_url()
         assert True
+
+    # def test_dashboard(self, login_page, business_login_page):
+
+    #     login_test = TestLoginRegression()
+
+    #     login_test.test_login_with_valid_phone(login_page)
+    #     login_test.test_business_login(business_login_page)
+
+    @pytest.mark.regression
+    @pytest.mark.parametrize("competition_data", [load_competition_test_data()])
+
+    def test_create_general_competition(
+        self, competitions_page: CompetitionsPage, competition_data: dict
+    ):
+        """Create a general competition using dynamic test data."""
+        competitions_page.navigate_to_competitions()
+        competitions_page.select_general_competition()
+        competitions_page.select_region(competition_data["region"])
+        competitions_page.upload_image(competition_data["image"])
+        competitions_page.enter_title(competition_data["title"])
+        competitions_page.enter_about_competition(competition_data["about"])
+        competitions_page.enter_age_limit(competition_data["age_limit"])
+        competitions_page.enter_winners_quantity( competition_data["winners_quantity"] )
+        competitions_page.enter_contact_number(competition_data["contact_number"])
+        competitions_page.click_next()
+        competitions_page.accept_usage_guidance()
+        competitions_page.enter_competition_terms(competition_data["terms"])
+        competitions_page.click_next_terms()
+        competitions_page.select_start_date(competition_data["start_date"])
+        competitions_page.select_start_time(competition_data["start_time"])
+        competitions_page.enter_campaign_length(competition_data["length"])
+        competitions_page.click_next_duration()
+        competitions_page.publish_competition()
+        competitions_page.confirm_publish()
+        competitions_page.close_published_message()
+        competitions_page.skip_post_creation_setup()
+        competitions_page.go_back()
+
+        assert competitions_page.new_competition.is_visible(), (
+            "The competitions page should be visible after returning "
+            "from the published competition."
+        )
+
     # @pytest.mark.regression
-    @pytest.mark.parametrize("event", load_event_test_data())
-    def test_event_creation(self, events_page: EventsPage , event: dict):
-        """Test event  navigation."""
-        events_page.navigate_to_events()
-        events_page.select_system_type(event)
-        events_page.select_event_type(event)
-        events_page.select_communication_type(event)
-        events_page.enable_event_sharing()
-        events_page.fill_event_name(event)
-        events_page.fill_event_description(event)
-        events_page.set_no_age_restriction()
-        events_page.set_no_capacity_limit()
-        events_page.select_event_category(event)
-        
-        
-
-        assert True
-
-
-
-
-
-
-
-#     @pytest.mark.regression
-#     async def test_login_empty_phone_field(self, login_page: LoginPage):
-#         """Test login with empty phone field."""
-#         await login_page.navigate()
-#         await login_page.click_login_button()
-#         await login_page.fill_country_code()
-#         await login_page.submit_login()
-#         assert True
-
-#     @pytest.mark.regression
-#     async def test_stay_logged_in_checkbox(self, login_page: LoginPage):
-#         """Test stay logged in checkbox functionality."""
-#         await login_page.navigate()
-#         await login_page.click_login_button()
-#         await login_page.check_stay_logged_in()
-#         assert True
-
-#     @pytest.mark.regression
-#     async def test_multiple_modal_opens_and_closes(self, login_page: LoginPage):
-#         """Test opening and closing login modal multiple times."""
-#         await login_page.navigate()
-#         for _ in range(3):
-#             await login_page.click_login_button()
-#             await login_page.close_modal()
-#         assert True
-
-#     @pytest.mark.regression
-#     async def test_country_code_variations(self, login_page: LoginPage):
-#         """Test different country code formats."""
-#         country_codes = ["+353", "+44", "+1"]
-#         for code in country_codes:
-#             await login_page.navigate()
-#             await login_page.click_login_button()
-#             await login_page.fill_country_code(code)
-#             await login_page.close_modal()
-
-
-# class TestDashboardRegression:
-#     """Regression tests for dashboard functionality."""
-
-#     @pytest.mark.regression
-#     async def test_currency_selector_all_options(self, dashboard_page: DashboardPage):
-#         """Test all currency options."""
-#         await dashboard_page.navigate_to_dashboard()
-#         currencies = ["EUR", "GBP", "USD", "PKR"]
-#         for currency in currencies:
-#             await dashboard_page.select_currency(currency)
-#             # Verify selection
-#             assert True
-
-#     @pytest.mark.regression
-#     async def test_date_filter_all_options(self, dashboard_page: DashboardPage):
-#         """Test all date filter options."""
-#         await dashboard_page.navigate_to_dashboard()
-#         filters = ["all-time", "last-week", "last-month"]
-#         for date_filter in filters:
-#             await dashboard_page.set_date_filter(date_filter)
-#             assert True
+    # async def test_date_filter_all_options(self, dashboard_page: DashboardPage):
+    #     """Test all date filter options."""
+    #     await dashboard_page.navigate_to_dashboard()
+    #     filters = ["all-time", "last-week", "last-month"]
+    #     for date_filter in filters:
+    #         await dashboard_page.set_date_filter(date_filter)
+    #         assert True
 
 #     @pytest.mark.regression
 #     async def test_dashboard_data_retrieval(self, dashboard_page: DashboardPage):

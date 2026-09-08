@@ -1,4 +1,0 @@
-INFO     pages.base_page:events_page.py:113 Navigating to Events page
-INFO     fixtures.browser_fixture:browser_fixture.py:104 Closing page
-INFO     fixtures.browser_fixture:browser_fixture.py:82 Closing browser context
-INFO     fixtures.browser_fixture:browser_fixture.py:34 Closing browser

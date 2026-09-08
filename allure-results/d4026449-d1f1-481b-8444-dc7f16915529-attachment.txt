@@ -1,4 +1,0 @@
-[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
-[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown
-[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
-[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown

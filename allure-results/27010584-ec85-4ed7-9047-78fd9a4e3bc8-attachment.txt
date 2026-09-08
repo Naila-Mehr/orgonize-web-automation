@@ -1,0 +1,5 @@
+2026-09-08 13:33:26 - conftest - ERROR - Test failed: test_create_general_competition[competition_data0]
+2026-09-08 13:33:26 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_create_general_competition[competition_data0].png
+2026-09-08 13:33:26 - fixtures.browser_fixture - INFO - Closing page
+2026-09-08 13:33:27 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-08 13:33:28 - fixtures.browser_fixture - INFO - Closing browser

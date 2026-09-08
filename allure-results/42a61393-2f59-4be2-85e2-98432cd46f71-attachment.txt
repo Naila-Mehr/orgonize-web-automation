@@ -1,4 +1,0 @@
-[32mINFO    [0m pages.base_page:business_login_page.py:26 Opening Avatar dropdown
-[32mINFO    [0m pages.base_page:business_login_page.py:30 Click Switch Accounts
-[32mINFO    [0m pages.base_page:business_login_page.py:34 Clicking business and letting Angular handle state internally
-[32mINFO    [0m pages.base_page:business_login_page.py:48 Verifying Dashboard title visibility

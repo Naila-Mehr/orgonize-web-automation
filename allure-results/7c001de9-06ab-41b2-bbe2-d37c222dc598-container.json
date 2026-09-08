@@ -1,1 +1,0 @@
-{"uuid": "e9438da6-056f-48de-ab21-125e8dbb43a4", "children": ["fa76f415-b810-4f37-a19a-e96807abe18c"], "befores": [{"name": "login_page", "status": "passed", "start": 1784526549873, "stop": 1784526549873}], "afters": [{"name": "login_page::<lambda>", "start": 1784526549979}], "start": 1784526549873, "stop": 1784526549979}

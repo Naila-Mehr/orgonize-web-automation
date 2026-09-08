@@ -1,9 +1,0 @@
-INFO     pages.base_page:events_page.py:97 Navigating to Events page
-INFO     pages.base_page:events_page.py:120 Selecting system type: orgonize
-INFO     pages.base_page:events_page.py:128 Connected: True
-INFO     pages.base_page:events_page.py:129 Disabled: False
-INFO     pages.base_page:events_page.py:130 Pointer Events: auto
-INFO     pages.base_page:events_page.py:131 Bounding Box: {'x': 643.9453125, 'y': 631, 'width': 133.0546875, 'height': 40}
-INFO     fixtures.browser_fixture:browser_fixture.py:104 Closing page
-INFO     fixtures.browser_fixture:browser_fixture.py:82 Closing browser context
-INFO     fixtures.browser_fixture:browser_fixture.py:34 Closing browser

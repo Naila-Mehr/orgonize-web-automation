@@ -1,6 +1,0 @@
-2026-07-20 10:51:04 - pages.base_page - INFO - Navigating to Events page
-2026-07-20 10:51:04 - conftest - ERROR - Test failed: test_event_creation[event0]
-2026-07-20 10:51:04 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_event_creation[event0].png
-2026-07-20 10:51:04 - fixtures.browser_fixture - INFO - Closing page
-2026-07-20 10:51:04 - fixtures.browser_fixture - INFO - Closing browser context
-2026-07-20 10:51:04 - fixtures.browser_fixture - INFO - Closing browser

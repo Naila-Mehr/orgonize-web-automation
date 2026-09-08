@@ -1,3 +1,0 @@
-2026-07-22 00:23:00 - pages.base_page - INFO - Opening Avatar dropdown
-2026-07-22 00:23:30 - conftest - ERROR - Test failed: test_business_login
-2026-07-22 00:23:31 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_business_login.png
