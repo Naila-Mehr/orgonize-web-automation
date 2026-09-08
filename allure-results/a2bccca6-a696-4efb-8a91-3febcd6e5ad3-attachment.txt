@@ -1,1 +1,0 @@
-2026-07-16 11:21:01 - fixtures.browser_fixture - INFO - Starting chromium browser

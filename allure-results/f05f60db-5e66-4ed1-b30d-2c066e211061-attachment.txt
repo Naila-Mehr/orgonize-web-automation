@@ -1,6 +1,0 @@
-2026-07-21 10:35:59 - fixtures.browser_fixture - INFO - Starting chromium browser
-2026-07-21 10:36:01 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
-2026-07-21 10:36:01 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
-2026-07-21 10:36:02 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
-2026-07-21 10:36:32 - conftest - ERROR - Test failed: test_login_with_valid_phone
-2026-07-21 10:36:32 - conftest - INFO - Saved failure screenshot to: /Users/mahmoonabhatti/web-automation/screenshots/test_login_with_valid_phone.png

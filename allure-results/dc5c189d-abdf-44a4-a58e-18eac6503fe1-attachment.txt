@@ -1,1 +1,0 @@
-[32mINFO    [0m pages.base_page:business_login_page.py:21 Opening Avatar dropdown

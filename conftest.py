@@ -3,9 +3,11 @@ Pytest configuration file.
 """
 
 import os
+import json
 import pytest
 from pathlib import Path
 from fixtures.browser_fixture import browser, context, page
+from pages.competitions_page import CompetitionsPage
 from pages.login_page import LoginPage
 from pages.business_login_page import BusinessLoginPage
 from pages.generated_event_page import GeneratedEventPage
@@ -16,7 +18,7 @@ from pages.events_page import EventsPage
 # from pages.home_page import HomePage
 # from pages.event_detail_page import EventDetailPage
 # from pages.search_page import SearchPage
-from utils.config import SCREENSHOTS_DIR  # Assuming SCREENSHOTS_DIR is defined here
+from utils.config import SCREENSHOTS_DIR, TEST_DATA_DIR
 from utils.logger import setup_logger
 
 logger = setup_logger(__name__)
@@ -45,10 +47,10 @@ def business_login_page(page):
     return BusinessLoginPage(page)
 
 
-@pytest.fixture
-def dashboard_page(page):
-    """Dashboard page fixture (Sync)."""
-    return DashboardPage(page)
+# @pytest.fixture
+# def dashboard_page(page):
+#     """Dashboard page fixture (Sync)."""
+#     return DashboardPage(page)
 
 
 @pytest.fixture
@@ -85,34 +87,42 @@ def business_logged_in_page(logged_in_page, business_login_page):
 
     return logged_in_page
 
-@pytest.fixture
-def organizer_page(page):
-    """Organizer page fixture (Sync)."""
-    return OrganizerPage(page)
+# @pytest.fixture
+# def organizer_page(page):
+#     """Organizer page fixture (Sync)."""
+#     return OrganizerPage(page)
 
 
 @pytest.fixture
-def competition_page(page):
+def competitions_page(page):
     """Competition page fixture (Sync)."""
-    return CompetitionPage(page)
+    return CompetitionsPage(page)
 
 
 @pytest.fixture
-def home_page(page):
-    """Home page fixture (Sync)."""
-    return HomePage(page)
+def competition_data():
+    """Load general competition values from JSON test data."""
+    data_path = TEST_DATA_DIR / "competition_data.json"
+    with data_path.open(encoding="utf-8") as file:
+        return json.load(file)
 
 
-@pytest.fixture
-def event_detail_page(page):
-    """Event detail page fixture (Sync)."""
-    return EventDetailPage(page)
+# @pytest.fixture
+# def home_page(page):
+#     """Home page fixture (Sync)."""
+#     return HomePage(page)
 
 
-@pytest.fixture
-def search_page(page):
-    """Search page fixture (Sync)."""
-    return SearchPage(page)
+# @pytest.fixture
+# def event_detail_page(page):
+#     """Event detail page fixture (Sync)."""
+#     return EventDetailPage(page)
+
+
+# @pytest.fixture
+# def search_page(page):
+#     """Search page fixture (Sync)."""
+#     return SearchPage(page)
 
 
 @pytest.hookimpl(tryfirst=True, hookwrapper=True)

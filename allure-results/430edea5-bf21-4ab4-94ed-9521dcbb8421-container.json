@@ -1,1 +1,0 @@
-{"uuid": "51096920-df32-413e-93c1-7b7135911373", "befores": [{"name": "event", "status": "passed", "start": 1784661593931, "stop": 1784661593931}], "afters": [{"name": "event::<lambda>", "start": 1784661593956}], "start": 1784661593931, "stop": 1784661593956}

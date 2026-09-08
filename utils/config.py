@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).parent.parent
 # test data path
 TEST_DATA_DIR = BASE_DIR / "test_data"
 EVENT_DATA_PATH = TEST_DATA_DIR / "event_data.json"
-
+COMPETITION_DATA_PATH = TEST_DATA_DIR / "competition_data.json"
 
 # URLs
 BASE_URL = os.getenv("BASE_URL", "https://staging.orgonize.com/")

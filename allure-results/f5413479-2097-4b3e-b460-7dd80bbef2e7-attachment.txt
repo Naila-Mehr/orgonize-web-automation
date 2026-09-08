@@ -1,3 +1,0 @@
-2026-07-22 00:22:03 - pages.base_page - INFO - Opening Avatar dropdown
-2026-07-22 00:22:03 - conftest - ERROR - Test failed: test_business_login
-2026-07-22 00:22:03 - conftest - ERROR - Failed to capture screenshot: Page.screenshot: Target page, context or browser has been closed
