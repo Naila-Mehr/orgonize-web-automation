@@ -1,0 +1,1 @@
+{"uuid": "ff75112a-8d69-449d-9ae7-ab0f3a785cfb", "children": ["feb30ee0-df73-450a-8416-1c0413d05f2f"], "befores": [{"name": "competitions_page", "status": "passed", "start": 1789039868412, "stop": 1789039868412}], "afters": [{"name": "competitions_page::<lambda>", "start": 1789039934366}], "start": 1789039868412, "stop": 1789039934366}
