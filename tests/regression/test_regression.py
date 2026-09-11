@@ -8,6 +8,7 @@ from pages.business_login_page import BusinessLoginPage
 from pages.events_page import EventsPage
 from utils.config import EVENT_DATA_PATH
 from utils.config import COMPETITION_DATA_PATH
+from utils.config import EVENT_COMPETITION_DATA_PATH
 
 # from pages.organizer_page import OrganizerPage
 from pages.competitions_page import CompetitionsPage
@@ -21,6 +22,12 @@ def load_competition_test_data():
     """Reads data using the path provided by config.py"""
     with open(COMPETITION_DATA_PATH, "r", encoding="utf-8") as file:
         return json.load(file)
+
+def load_event_competition_test_data():
+    """Reads data using the path provided by config.py"""   
+    with open(EVENT_COMPETITION_DATA_PATH, "r", encoding="utf-8") as file:
+        return json.load(file)
+    
     
 # class TestLoginRegression:
 #     """Regression tests for login functionality."""
@@ -90,6 +97,12 @@ class TestCompetitionsRegression:
     #     login_test.test_login_with_valid_phone(login_page)
     #     login_test.test_business_login(business_login_page)
 
+
+
+    #--------------------------------------------------------------------------------------------------------------------
+
+    #General competition function calls
+
     @pytest.mark.regression
     @pytest.mark.parametrize("competition_data", [load_competition_test_data()])
 
@@ -124,6 +137,100 @@ class TestCompetitionsRegression:
             "The competitions page should be visible after returning "
             "from the published competition."
         )
+
+
+        #----------------------------------------------------------------------------------------------
+
+    @pytest.mark.regression
+    @pytest.mark.parametrize( "competition_data", [load_event_competition_test_data()] )
+
+# Event competition function calls
+
+    def test_create_event_competition(
+        self, competitions_page: CompetitionsPage, competition_data: dict
+    ):
+        """Create a competition linked to an existing event."""
+        competitions_page.navigate_to_competitions()
+        competitions_page.select_event_competition()
+        competitions_page.link_event()
+        competitions_page.search_event(competition_data["event_name"])
+        competitions_page.select_event_checkbox()
+        competitions_page.select_linked_event()
+        competitions_page.upload_image(competition_data["image"])
+        competitions_page.enter_title(competition_data["title"])
+        competitions_page.enter_about_competition(competition_data["about"])
+        competitions_page.enter_age_limit(competition_data["age_limit"])
+        competitions_page.enter_winners_quantity( competition_data["winners_quantity"])
+        competitions_page.enter_contact_number( competition_data["contact_number"] )
+        competitions_page.click_next()
+        competitions_page.accept_usage_guidance()
+        competitions_page.enter_competition_terms(competition_data["terms"])
+        competitions_page.click_next_terms()
+        competitions_page.select_start_date(competition_data["start_date"])
+        competitions_page.select_start_time(competition_data["start_time"])
+        competitions_page.draw_dates(competition_data["draw_date"])
+        competitions_page.select_draw_time(competition_data["draw_time"])
+        competitions_page.click_next_duration()
+        competitions_page.publish_competition()
+        competitions_page.confirm_publish()
+        competitions_page.close_published_message()
+        competitions_page.skip_post_creation_setup()
+        competitions_page.go_back()
+
+        assert competitions_page.new_competition.is_visible(), (
+            "The competitions page should be visible after returning "
+            "from the published event competition."
+        )
+
+        
+
+#--------------------------------------------------------------------------------------------------------------
+
+# event attendee competition function calls
+
+
+    @pytest.mark.regression
+    @pytest.mark.parametrize( "competition_data", [load_event_competition_test_data()] )
+
+
+    def test_create_event_attendee_competition(
+        self, competitions_page: CompetitionsPage, competition_data: dict
+    ):
+        """Create a competition linked to an existing event."""
+        competitions_page.navigate_to_competitions()
+        competitions_page.select_event_attendee_competition()
+        competitions_page.link_event()
+        competitions_page.search_event(competition_data["event_name"])
+        competitions_page.select_event_checkbox()
+        competitions_page.select_linked_event()
+        competitions_page.upload_image(competition_data["image"])
+        competitions_page.enter_title(competition_data["title"])
+        competitions_page.enter_about_competition(competition_data["about"])
+        competitions_page.enter_age_limit(competition_data["age_limit"])
+        competitions_page.enter_winners_quantity( competition_data["winners_quantity"])
+        competitions_page.enter_contact_number( competition_data["contact_number"] )
+        competitions_page.click_next()
+        competitions_page.accept_usage_guidance()
+        competitions_page.enter_competition_terms(competition_data["terms"])
+        competitions_page.click_next_terms()
+        competitions_page.select_start_date(competition_data["start_date"])
+        competitions_page.select_start_time(competition_data["start_time"])
+        competitions_page.draw_dates(competition_data["draw_date"])
+        competitions_page.select_draw_time(competition_data["draw_time"])
+        competitions_page.click_next_duration()
+        competitions_page.publish_competition()
+        competitions_page.confirm_publish()
+        competitions_page.close_published_message()
+        competitions_page.skip_post_creation_setup()
+        competitions_page.go_back()
+
+        assert competitions_page.new_competition.is_visible(), (
+            "The competitions page should be visible after returning "
+            "from the published event competition."
+        )
+
+# #--------------------------------------------------------------------------------------------
+
 
     # @pytest.mark.regression
     # async def test_date_filter_all_options(self, dashboard_page: DashboardPage):

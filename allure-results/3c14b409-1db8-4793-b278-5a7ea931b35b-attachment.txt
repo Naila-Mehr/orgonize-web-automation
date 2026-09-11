@@ -1,0 +1,3 @@
+2026-09-10 16:24:34 - fixtures.browser_fixture - INFO - Closing page
+2026-09-10 16:24:37 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-10 16:24:37 - fixtures.browser_fixture - INFO - Closing browser
