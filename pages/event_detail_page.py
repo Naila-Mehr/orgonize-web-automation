@@ -1,4 +1,4 @@
-# """
+# """"
 # Event detail page object for viewing and booking events.
 # """
 #
