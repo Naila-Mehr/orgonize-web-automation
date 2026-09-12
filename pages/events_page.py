@@ -54,7 +54,7 @@ class EventsPage(BasePage):
         self.event_category = page.locator('[data-testid="add-main-category-btn"]')
         self.no_capacity_limit = page.locator( '[data-testid="checkbox-no-venue-limit"]')
         self.age_restriction = page.locator('[data-testid="checkbox-no-age-limit"]')
-        self.no_age = page.locator('[data-testid="checkbox-no-age-limit"]')
+        self.no_age_limit = self.page.get_by_text("No Age Limit", exact=True)
         self.basic_information = page.get_by_role("heading",name="Basic Information")
         self.search_box = self.page.get_by_placeholder("Search category")
 
