@@ -9,6 +9,7 @@ dist/
 videos/
 allure-results/
 screenshots/
+traces/
 
 # Compiled Java class files
 *.class
