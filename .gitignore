@@ -10,6 +10,7 @@ videos/
 allure-results/
 screenshots/
 traces/
+allure-report/
 
 # Compiled Java class files
 *.class
