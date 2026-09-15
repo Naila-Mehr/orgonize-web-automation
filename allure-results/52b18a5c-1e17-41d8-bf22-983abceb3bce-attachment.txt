@@ -1,0 +1,8 @@
+2026-09-15 13:22:14 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-09-15 13:22:14 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-09-15 13:22:14 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-09-15 13:22:14 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-15 13:22:24 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-15 13:22:25 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-15 13:22:56 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-15 13:22:56 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png

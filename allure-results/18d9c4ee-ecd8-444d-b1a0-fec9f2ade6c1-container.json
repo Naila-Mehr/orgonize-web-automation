@@ -1,0 +1,1 @@
+{"uuid": "961be3f9-78e3-41ae-9f08-2e5b675d7e49", "befores": [{"name": "competition_data", "status": "passed", "start": 1789127816726, "stop": 1789127816726}], "afters": [{"name": "competition_data::<lambda>", "start": 1789127818846}], "start": 1789127816726, "stop": 1789127818846}

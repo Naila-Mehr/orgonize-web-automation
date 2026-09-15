@@ -1,0 +1,6 @@
+2026-09-15 12:23:27 - pages.base_page - INFO - Navigating to Events page
+2026-09-15 12:23:33 - conftest - ERROR - Test failed: test_other_ticket_event_creation[event0]
+2026-09-15 12:23:33 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_other_ticket_event_creation[event0].png
+2026-09-15 12:23:33 - fixtures.browser_fixture - INFO - Closing page
+2026-09-15 12:23:34 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-15 12:23:34 - fixtures.browser_fixture - INFO - Closing browser

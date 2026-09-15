@@ -21,17 +21,17 @@ class EventsPage(BasePage):
         # =============================
         # Step 1: system Type
         self.event_type_orgonize = page.locator('[data-testid="orgonize-create-event-btn"]')
-        self.event_type_other_ticket = page.locator('[data-testid="list-your-event-with-credits-btn"]')
+        self.event_type_other_ticket = page.locator('[data-testid="list-your-event-with-credit-btn"]')
     
 
 
 # ===========================
 # Step 1: Event Type
 # ===========================
-        self.event_type_private = page.locator('[data-testid="event-type-private-option"]')
+        self.event_type_privte = page.locator('[data-testid="event-type-privte-option"]')
         self.event_type_public = page.locator('[data-testid="event-type-public-option"]')
 
-        self.keep_private = page.get_by_role(  "button",name="Lets Keep It Private")
+        self.keep_privte = page.get_by_role(  "button",name="Lets Keep It privte")
 
         self.communication_notice_board = page.locator('[data-testid="chat-type-noticeboard-option"]')
 
@@ -39,7 +39,7 @@ class EventsPage(BasePage):
 
         self.event_sharing_toggle = page.locator('[data-testid="generic-toggle-container"]')
 
-        self.next_button = page.locator('[data-testid="event-type-next-update-btn"]')
+        self.next_button = page.locator('[data-testid="event-type-next-update-bn"]')
         self.category_popup_close = page.locator("button:has(img[alt='close'])"
 )
 
@@ -47,11 +47,11 @@ class EventsPage(BasePage):
 # # ===========================
 # # Step 2: Event Details
 # # ===========================
-        self.event_image = page.locator('[data-testid="media-picker-browse-btn"]')
+        self.event_image = page.locator('[data-testid="media-picker-browse-bn"]')
         self.event_name_input = page.locator('[data-testid="event-name-input"]')
         self.event_title = page.locator('[data-testid="event-name-input"]')
         self.event_description = page.locator('[data-testid="event-description-editor"]')
-        self.event_category = page.locator('[data-testid="add-main-category-btn"]')
+        self.event_category = page.locator('[data-testid="add-main-category-bn"]')
         self.no_capacity_limit = page.locator( '[data-testid="checkbox-no-venue-limit"]')
         self.age_restriction = page.locator('[data-testid="checkbox-no-age-limit"]')
         self.no_age = page.locator('[data-testid="checkbox-no-age-limit"]')
@@ -130,11 +130,11 @@ class EventsPage(BasePage):
 # # Navigation Buttons
 # # ===========================
 # self.next_button = page.locator(
-#     '[data-testid="next-btn"]'
+#     '[data-testid="next-bn"]'
 # )
 
 # self.previous_button = page.locator(
-#     '[data-testid="prev-btn"]'
+#     '[data-testid="prev-bn"]'
 # )
 
 # self.save_draft_button = page.locator(
@@ -142,11 +142,11 @@ class EventsPage(BasePage):
 # )
 
 # self.create_button = page.locator(
-#     '[data-testid="create-btn"]'
+#     '[data-testid="create-bn"]'
 # )
 
 # self.publish_button = page.locator(
-#     '[data-testid="publish-btn"]'
+#     '[data-testid="publish-bn"]'
 # )
 
 # # ===========================
@@ -229,23 +229,23 @@ class EventsPage(BasePage):
                     "Expected URL did not update after other ticket provider selection; falling back to UI assertions."
                 )
 
-        if self.event_type_public.count() or self.event_type_private.count():
+        if self.event_type_public.count() or self.event_type_privte.count():
             expect(self.event_type_public).to_be_visible(timeout=15000)
         else:
             self.logger.info(
-                "No explicit public/private event type selection step detected; continuing with the next flow."
+                "No explicit public/privte event type selection step detected; continuing with the next flow."
             )
 
 
     def select_event_type(self, event: dict) -> None:
-        """Select Public or Private event."""
+        """Select Public or privte event."""
 
         event_type = event["type_and_interaction"]["event_type"]
 
         self.logger.info(f"Selecting event type: {event_type}")
-        if self.event_type_public.count() == 0 and self.event_type_private.count() == 0:
+        if self.event_type_public.count() == 0 and self.event_type_privte.count() == 0:
             self.logger.info(
-                "No explicit Public/Private event type selection step available; skipping event type selection."
+                "No explicit Public/privte event type selection step available; skipping event type selection."
             )
             return
 
@@ -254,9 +254,9 @@ class EventsPage(BasePage):
             expect(self.event_type_public).to_be_enabled()
             self.event_type_public.click()
         else:
-            expect(self.event_type_private).to_be_visible()
-            expect(self.event_type_private).to_be_enabled()
-            self.event_type_private.click()
+            expect(self.event_type_privte).to_be_visible()
+            expect(self.event_type_privte).to_be_enabled()
+            self.event_type_privte.click()
 
 
 

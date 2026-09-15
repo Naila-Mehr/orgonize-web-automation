@@ -1,0 +1,17 @@
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:22 Starting chromium browser
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:49 Creating browser context with desktop configurations
+[32mINFO    [0m fixtures.browser_fixture:browser_fixture.py:97 Creating page with base URL: https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown
+[32mINFO    [0m pages.base_page:login_page.py:80 Selecting Pakistan as country code
+[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown
+[32mINFO    [0m pages.base_page:login_page.py:80 Selecting Pakistan as country code
+[32mINFO    [0m pages.base_page:base_page.py:26 Navigating to https://staging.orgonize.com/
+[32mINFO    [0m pages.base_page:login_page.py:70 Opening Avatar dropdown
+[32mINFO    [0m pages.base_page:login_page.py:80 Selecting Pakistan as country code
+[32mINFO    [0m pages.base_page:login_page.py:103 Appending phone number: 3145391827
+[32mINFO    [0m pages.base_page:login_page.py:139 Setting 'Stay Logged In' checkbox to: True
+[32mINFO    [0m pages.base_page:login_page.py:152 Clicking Log In / Sign Up submission button
+[32mINFO    [0m pages.base_page:login_page.py:173 Submitting 6-digit OTP code sequentially
+[32mINFO    [0m pages.base_page:login_page.py:186 Verifying 'logged in successfully' snackbar appearance.

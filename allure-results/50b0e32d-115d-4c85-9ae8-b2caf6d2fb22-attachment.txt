@@ -1,0 +1,13 @@
+2026-09-14 18:05:19 - pages.base_page - INFO - Navigating to Events page
+2026-09-14 18:05:21 - pages.base_page - INFO - Selecting system type: orgonize
+2026-09-14 18:05:21 - pages.base_page - INFO - Connected: True
+2026-09-14 18:05:21 - pages.base_page - INFO - Disabled: False
+2026-09-14 18:05:21 - pages.base_page - INFO - Pointer Events: auto
+2026-09-14 18:05:21 - pages.base_page - INFO - Bounding Box: {'x': 644.1500244140625, 'y': 622.6000366210938, 'width': 133.04998779296875, 'height': 40}
+2026-09-14 18:06:38 - pages.base_page - WARNING - Expected URL did not update after orgonize event selection; falling back to UI assertions.
+2026-09-14 18:06:38 - pages.base_page - INFO - No explicit public/private event type selection step detected; continuing with the next flow.
+2026-09-14 18:06:38 - conftest - ERROR - Test failed: test_other_ticket_event_creation[event0]
+2026-09-14 18:06:38 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_other_ticket_event_creation[event0].png
+2026-09-14 18:06:38 - fixtures.browser_fixture - INFO - Closing page
+2026-09-14 18:06:40 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-14 18:06:40 - fixtures.browser_fixture - INFO - Closing browser

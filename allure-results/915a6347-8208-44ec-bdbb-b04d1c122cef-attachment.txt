@@ -1,0 +1,7 @@
+2026-09-15 14:54:27 - pages.base_page - INFO - Navigating to Events page
+2026-09-15 14:54:29 - pages.base_page - INFO - Navigating to Other Ticket Provider event creation page
+2026-09-15 14:54:29 - pages.base_page - INFO - Selecting Public event type
+2026-09-15 14:54:33 - pages.base_page - INFO - Public event type selected
+2026-09-15 14:54:51 - fixtures.browser_fixture - INFO - Closing page
+2026-09-15 14:54:52 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-15 14:54:52 - fixtures.browser_fixture - INFO - Closing browser

@@ -13,6 +13,7 @@ EVENT_DATA_PATH = TEST_DATA_DIR / "event_data.json"
 COMPETITION_DATA_PATH = TEST_DATA_DIR / "competition_data.json"
 EVENT_COMPETITION_DATA_PATH = TEST_DATA_DIR / "event_competition_data.json"
 
+
 # URLs
 BASE_URL = os.getenv("BASE_URL", "https://staging.orgonize.com/")
 API_URL = os.getenv("API_URL", "https://staging-api.orgonize.com/Competition")
