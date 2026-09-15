@@ -1,0 +1,5 @@
+2026-09-11 16:56:58 - conftest - ERROR - Test failed: test_create_event_attendee_competition[competition_data0]
+2026-09-11 16:56:58 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_create_event_attendee_competition[competition_data0].png
+2026-09-11 16:56:58 - fixtures.browser_fixture - INFO - Closing page
+2026-09-11 16:56:59 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-11 16:57:00 - fixtures.browser_fixture - INFO - Closing browser

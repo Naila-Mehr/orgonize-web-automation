@@ -1,0 +1,2 @@
+2026-09-11 16:56:56 - conftest - ERROR - Test failed: test_create_event_competition[competition_data0]
+2026-09-11 16:56:56 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_create_event_competition[competition_data0].png

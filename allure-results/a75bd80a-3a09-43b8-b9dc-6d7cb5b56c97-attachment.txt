@@ -1,0 +1,8 @@
+2026-09-15 14:39:07 - pages.base_page - INFO - Navigating to Events page
+2026-09-15 14:39:09 - pages.base_page - INFO - Navigating to Other Ticket Provider event creation page
+2026-09-15 14:39:09 - pages.base_page - INFO - Selecting Other Ticket Provider event type
+2026-09-15 14:39:14 - conftest - ERROR - Test failed: test_other_ticket_event_creation[event0]
+2026-09-15 14:39:14 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_other_ticket_event_creation[event0].png
+2026-09-15 14:39:14 - fixtures.browser_fixture - INFO - Closing page
+2026-09-15 14:39:15 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-15 14:39:15 - fixtures.browser_fixture - INFO - Closing browser

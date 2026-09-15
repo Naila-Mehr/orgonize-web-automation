@@ -13,6 +13,7 @@ from pages.business_login_page import BusinessLoginPage
 from pages.generated_event_page import GeneratedEventPage
 # from pages.dashboard_page import DashboardPage
 from pages.events_page import EventsPage
+from pages.Other_Ticket_Provider import OtherTicketPage
 # from pages.organizer_page import OrganizerPage
 # from pages.competition_page import CompetitionPage
 # from pages.home_page import HomePage
@@ -58,6 +59,10 @@ def events_page(page):
     """Events page fixture (Sync)."""
     return EventsPage(page)
 
+@pytest.fixture
+def other_events_page(page):
+    """Other Ticket Provider page fixture (Sync)."""
+    return OtherTicketPage(page)
 
 
 @pytest.fixture

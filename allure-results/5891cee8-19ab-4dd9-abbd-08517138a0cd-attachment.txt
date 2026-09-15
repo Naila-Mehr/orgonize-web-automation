@@ -1,0 +1,13 @@
+2026-09-11 16:55:40 - pages.base_page - INFO - Navigating to Events page
+2026-09-11 16:55:41 - pages.base_page - INFO - Selecting system type: orgonize
+2026-09-11 16:55:41 - pages.base_page - INFO - Connected: True
+2026-09-11 16:55:41 - pages.base_page - INFO - Disabled: False
+2026-09-11 16:55:41 - pages.base_page - INFO - Pointer Events: auto
+2026-09-11 16:55:41 - pages.base_page - INFO - Bounding Box: {'x': 644.1500244140625, 'y': 622.6000366210938, 'width': 133.04998779296875, 'height': 40}
+2026-09-11 16:56:45 - pages.base_page - INFO - Selecting event type: public
+2026-09-11 16:56:45 - pages.base_page - INFO - Selecting communication type: notice-board
+2026-09-11 16:56:45 - pages.base_page - INFO - Enable Event Sharing
+2026-09-11 16:56:46 - pages.base_page - INFO - Filling event name: AI Innovation Summit 2026
+2026-09-11 16:56:46 - pages.base_page - INFO - Filling event description
+2026-09-11 16:56:52 - conftest - ERROR - Test failed: test_event_creation[event0]
+2026-09-11 16:56:52 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_event_creation[event0].png

@@ -1,0 +1,22 @@
+2026-09-14 15:31:20 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-09-14 15:31:21 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-09-14 15:31:21 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-09-14 15:31:21 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-14 15:31:25 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-14 15:31:26 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-14 15:31:26 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-09-14 15:31:32 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-14 15:31:32 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png
+2026-09-14 15:31:35 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-14 15:31:38 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-14 15:31:38 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-14 15:32:09 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-14 15:32:09 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png
+2026-09-14 15:32:11 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-14 15:32:14 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-14 15:32:15 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-14 15:32:15 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-09-14 15:32:16 - pages.base_page - INFO - Setting 'Stay Logged In' checkbox to: True
+2026-09-14 15:32:16 - pages.base_page - INFO - Clicking Log In / Sign Up submission button
+2026-09-14 15:32:16 - pages.base_page - INFO - Submitting 6-digit OTP code sequentially
+2026-09-14 15:32:17 - pages.base_page - INFO - Verifying 'logged in successfully' snackbar appearance.

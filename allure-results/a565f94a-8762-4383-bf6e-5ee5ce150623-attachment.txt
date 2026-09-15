@@ -1,0 +1,4 @@
+2026-09-11 17:40:29 - pages.base_page - INFO - Navigating to Events page
+2026-09-11 17:40:31 - fixtures.browser_fixture - INFO - Closing page
+2026-09-11 17:40:31 - fixtures.browser_fixture - INFO - Closing browser context
+2026-09-11 17:40:31 - fixtures.browser_fixture - INFO - Closing browser

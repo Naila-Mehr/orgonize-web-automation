@@ -1,0 +1,20 @@
+2026-09-11 17:53:06 - fixtures.browser_fixture - INFO - Starting chromium browser
+2026-09-11 17:53:06 - fixtures.browser_fixture - INFO - Creating browser context with desktop configurations
+2026-09-11 17:53:06 - fixtures.browser_fixture - INFO - Creating page with base URL: https://staging.orgonize.com/
+2026-09-11 17:53:06 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-11 17:53:15 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-11 17:53:15 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-11 17:53:16 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-09-11 17:53:22 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-11 17:53:22 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png
+2026-09-11 17:53:24 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-11 17:53:27 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-11 17:53:28 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-11 17:53:58 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-11 17:53:59 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png
+2026-09-11 17:54:01 - pages.base_page - INFO - Navigating to https://staging.orgonize.com/
+2026-09-11 17:54:03 - pages.base_page - INFO - Opening Avatar dropdown
+2026-09-11 17:54:03 - pages.base_page - INFO - Selecting Pakistan as country code
+2026-09-11 17:54:04 - pages.base_page - INFO - Appending phone number: 3145391827
+2026-09-11 17:54:09 - conftest - ERROR - Test failed: test_login_with_valid_phone
+2026-09-11 17:54:10 - conftest - INFO - Saved failure screenshot to: C:\Users\Lenovo\Downloads\web-automation\screenshots\test_login_with_valid_phone.png
