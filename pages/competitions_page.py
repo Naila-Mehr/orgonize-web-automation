@@ -1,4 +1,4 @@
-"""Page object for creating and managing competitions."""
+#  """Page object for creating and managing competitions."""
 
 from pathlib import Path
 import json

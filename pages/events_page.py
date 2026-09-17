@@ -62,42 +62,24 @@ class EventsPage(BasePage):
 # # Step 3: Location
 # # ===========================
         self.venue_name = page.locator('[data-testid="venue-name"]')
+        self.venu = page.locator('[data-testid="location-address-input]')
+        self.location_option = page.locator('[data-testid="location-option"]')
        
 
-# self.venue_address = page.locator(
-#     '[data-testid="venue-address"]'
-# )
+# step 4 : currency
 
-# self.venue_city = page.locator(
-#     '[data-testid="venue-city"]'
-# )
-
-# self.venue_country = page.locator(
-#     '[data-testid="venue-country"]'
-# )
-
-# self.event_currency = page.locator(
-#     '[data-testid="event-currency"]'
-# )
+        self.event_currency = page.locator('[data-testid="currency-picker-button"]')
+        self.currency_search = page.locator('[data-testid="currency-search-input"]')
+        self.currency_option = page.locator('[data-testid="currency-option"]')
+        self.currency_accept =  page.get_by_role("Button", name="Understood")
 
 # # ===========================
-# # Step 4: Date & Time
+# # Step 5: Date & Time
 # # ===========================
-# self.start_date = page.locator(
-#     '[data-testid="start-date"]'
-# )
-
-# self.start_time = page.locator(
-#     '[data-testid="start-time"]'
-# )
-
-# self.end_date = page.locator(
-#     '[data-testid="end-date"]'
-# )
-
-# self.end_time = page.locator(
-#     '[data-testid="end-time"]'
-# )
+        self.start_date = page.locator('[data-testid="event-start-date-input]')
+        self.start_time = page.locator('[data-testid="event-start-time-clock-icon"]')
+        self.end_date = page.locator('[data-testid="event-end-date-input"]')
+        self.end_time = page.locator('[data-testid="event-end-time-clock-icon"]')
 
 # # ===========================
 # # Step 5: Admission

@@ -83,7 +83,10 @@ def logged_in_page(page, login_page: LoginPage):
     login_page.complete_login_workflow()
     logger.info("User successfully logged in")
     return page
-@pytest.fixture
+
+
+#will use by all test file
+@pytest.fixture(scope="Module")
 def business_logged_in_page(logged_in_page, business_login_page):
 
     business_login_page.select_business()
