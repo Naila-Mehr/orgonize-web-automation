@@ -37,12 +37,12 @@ def pytest_configure(config):
 # --- REMOVED: event_loop fixture (No longer needed for sync tests) ---
 
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def login_page(page):
     """Login page fixture (Sync)."""
     return LoginPage(page)
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def business_login_page(page):
     """Login page fixture (Sync)."""
     return BusinessLoginPage(page)
@@ -54,7 +54,7 @@ def business_login_page(page):
 #     return DashboardPage(page)
 
 
-@pytest.fixture
+@pytest.fixture()
 def events_page(page):
     """Events page fixture (Sync)."""
     return EventsPage(page)
@@ -65,13 +65,7 @@ def other_events_page(page):
     return OtherTicketPage(page)
 
 
-@pytest.fixture
-def generated_event_page(page):
-    """Generated event page fixture (Sync)."""
-    return GeneratedEventPage(page)
-
-
-@pytest.fixture
+@pytest.fixture(scope='module')
 def logged_in_page(page, login_page: LoginPage):
     """
     Logged in page fixture (Sync).
@@ -86,7 +80,7 @@ def logged_in_page(page, login_page: LoginPage):
 
 
 #will use by all test file
-@pytest.fixture(scope="Module")
+@pytest.fixture(scope='module')
 def business_logged_in_page(logged_in_page, business_login_page):
 
     business_login_page.select_business()

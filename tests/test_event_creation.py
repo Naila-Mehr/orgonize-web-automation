@@ -14,10 +14,13 @@ def load_event_test_data():
 class TestLoginRegression:
     """Regression tests for login functionality."""
 
-    @pytest.mark.regression
     @pytest.mark.flaky(reruns=5, reruns_delay=2)
+    def test_login(self,business_logged_in_page):   
+        assert True 
+
+    @pytest.mark.regression
     @pytest.mark.parametrize("event", load_event_test_data())
-    def test_event_creation(self, events_page: EventsPage , event: dict, business_logged_in_page):
+    def test_event_creation(self, events_page: EventsPage , event: dict):
         """Test event  navigation."""
         events_page.navigate_to_events()
         events_page.select_system_type(event)
